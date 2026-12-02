@@ -2,7 +2,7 @@
 
 This Grasshopper definition takes two curves. The **directrix** sets the path through space, and the **generatrix** sets the cross-section. The definition fits a chain of circular arcs to the path, then sweeps the cross-section around each arc’s axis. Within a patch, the panels in each strip repeat by rotation. Changing the profile produces a new surface from the same fitted path.
 
-Companion to the paper by **Yuanpeng Liu and Yi Min Xie**, *Automation in Construction*, 193 (2027), 107376. [PDF](forward%20design%20paper.pdf) · [View at publisher](https://doi.org/10.1016/j.autcon.2026.107376)
+Companion to the paper by Yuanpeng Liu and Yi Min Xie, *Automation in Construction*, 193 (2027), 107376. [PDF](forward%20design%20paper.pdf) · [View at publisher](https://doi.org/10.1016/j.autcon.2026.107376)
 
 ![Six smooth free-form surfaces shown alongside their tessellations, with matching colors marking repeated elements](docs/images/design-examples.jpg)
 
